@@ -13,8 +13,7 @@
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrng4FLi/giphy.gif" width="30px"> About Me
 
 ```
-🎓 Integrated M.Tech CSE (Data Science) @ VIT Vellore  
-📈 CGPA: 9.11/10 | Consistent High Performer  
+🎓 Integrated M.Tech CSE (Data Science) @ VIT Vellore   
 🤖 Passionate about AI, Machine Learning & Explainable AI  
 🔬 Building intelligent systems that solve real-world problems  
 ⚡ Fast learner | Problem Solver | Tech Enthusiast  
@@ -131,7 +130,7 @@
 | 🎓 **Generative AI for Beginners: Build AI Chatbot** | 2025 |
 | 🏅 **Prompt-a-thon Hackathon Participation** (VIT Chennai) | 2025 |
 | 💻 **CodeChef VIT DevSOC'26 Participation** | 2026 |
-| ⭐ **M.Tech CGPA: 9.11/10** (Consistent Excellence) | 2023-2028 |
+
 
 </div>
 
@@ -145,8 +144,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://satheesh-portfolio-one.vercel.app)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manneysatheesh@gmail.com)
 
-**Phone:** +91 8667382469  
-**Location:** Kolathur, Chennai 🇮🇳
+
 
 </div>
 
